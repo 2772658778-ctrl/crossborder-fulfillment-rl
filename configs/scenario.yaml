@@ -1,0 +1,9 @@
+seed: 17
+orders_per_batch_min: 8
+orders_per_batch_max: 20
+events_per_batch_min: 2
+events_per_batch_max: 5
+train_families: ["low_disruption", "inventory_stress"]
+dev_families: ["sla_crisis"]
+held_out_world_slices: ["slice-c"]
+scenario_count_per_family: 300

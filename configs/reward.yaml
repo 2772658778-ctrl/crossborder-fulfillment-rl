@@ -1,0 +1,9 @@
+base_penalty: 10.0
+dev_scenario_path: data/processed/scenarios/dev.jsonl
+dev_baseline_rollout_path: data/processed/baseline_rollouts/dev_baselines_raw.jsonl
+efficiency_weights:
+  cost: 0.45
+  compensation: 0.20
+  inventory: 0.35
+service_tradeoff_weight: 4.0
+unresolved_tradeoff_weight: 24.0

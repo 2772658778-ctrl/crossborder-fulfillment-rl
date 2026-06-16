@@ -1,0 +1,14 @@
+model:
+  path: models/Qwen3-4B-Instruct
+
+data:
+  train_file: data/processed/rl/train.parquet
+  val_file: data/processed/rl/val.parquet
+
+train:
+  max_prompt_length: 2048
+  max_response_length: 256
+  train_batch_size: 4
+  ppo_mini_batch_size: 4
+  rollout_n: 4
+  max_steps: 800
