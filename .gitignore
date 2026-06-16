@@ -76,3 +76,12 @@ secrets.yaml
 secrets.json
 *.pem
 *.key
+
+# Data (processed, can be regenerated)
+data/processed/
+
+# Claude Code internal files
+AGENTS.md
+NEXT_SESSION_PROMPT.md
+progress.md
+session-handoff.md
